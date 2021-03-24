@@ -1,4 +1,9 @@
 # Présentation du projet
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/63372980/112367854-bdccb200-8cda-11eb-8555-de4f50e81596.png" />
+</p>
+
 ## À l'origine : un projet scolaire
 ### Introduction
 Le projet que j'entreprends actuellement est basé sur un projet encadré réalisé pour les TIPE de ma classe de PTSI, en groupe avec deux autres personnes.
