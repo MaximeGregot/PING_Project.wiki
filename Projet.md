@@ -5,3 +5,11 @@ Après avoir utilisé un microcontrôleur Arduino (Pro Mini), j'ai décidé de m
 ## Moteurs pas à pas
 Les moteurs utilisés sont des NEMA 17 (42x42mm), caractérisés par un courant nominal de 2.1A et un couple maximal de 65N.cm.
 
+
+## Contrôleurs de moteurs pas à pas
+Les contrôleurs utilisés pour commander les moteurs pas à pas sont des DM556, supportant une alimentation en 48V pour maximiser le couple à haute vitesse des moteurs pas à pas.
+
+## Structure en profilés
+Le squelette du projet a été réalisé en profilés aluminium modulaires, fournis par la société française SystéAl.
+
+## 
