@@ -12,4 +12,5 @@ Les contrôleurs utilisés pour commander les moteurs pas à pas sont des DM556,
 ## Structure en profilés
 Le squelette du projet a été réalisé en profilés aluminium modulaires, fournis par la société française SystéAl.
 
-## 
+## CAO
+Toute la structure, et une partie des pièces ont été ou sont en train d'être modélisées sous PTC Créo, afin de mieux prévoir l'encombrement de l'espace et permettre l'impression 3D d'une partie des pièces (les autres étant achetées ou obtenues à partir d'aluminium brut).
