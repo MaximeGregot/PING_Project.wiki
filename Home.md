@@ -1,27 +1,24 @@
-# Suivi de l'avancée du projet
-## Microcontrôleur utilisé
-Après avoir utilisé un microcontrôleur Arduino (Pro Mini), j'ai décidé de m'orienter vers un microcontrôleur Teensy 4.1, pour son grand nombre d'entrées/sorties disposant toutes d'une capacité d'interrupt, sa cadence de processeur beaucoup plus élevée et sa gestion en parallèle des LEDs.
+# Présentation du projet
+## À l'origine : un projet scolaire
+### Introduction
+Le projet que j'entreprends actuellement est basé sur un projet encadré réalisé pour les TIPE de ma classe de PTSI, en groupe avec deux autres personnes.
+Il consistait en un châssis issu d'une imprimante 3D non fonctionnelle, que j'ai modifié avec mon groupe pour en faire un jeu interactif basé sur l'un des premiers jeux vidéos : _Pong_, de la société Atari.
+
+### Photos - Vidéos
+![Ping_V1_GIF_480p](https://user-images.githubusercontent.com/63372980/112316049-079da400-8cab-11eb-9a91-33c32b1fff15.gif)
+
+![Apercu_final](https://user-images.githubusercontent.com/63372980/112311414-f8682780-8ca5-11eb-97df-240f8fa27a70.JPG)
+
+## Projet Ping V2
+Depuis octobre 2020, j'ai entrepris de recréer seul ce projet, de manière plus ambitieuse. L'objectif est de réaliser un jeu _Pong_ dont tous les éléments soient mécaniques (sans affichage LED, contrairement au précédent projet). De plus, il pourra être jouable jusqu'à 4 joueurs, et l'ensemble du mécanisme sera caché de la vue des utilisateurs, la transmission du mouvement des éléments se réalisant par un jeu d'aimants.
+
+![Chariot_haute_vitesse_GIF](https://user-images.githubusercontent.com/63372980/112321058-e25f6480-8caf-11eb-8ef4-e74ea85f8160.gif)
+
+# 
+
+Pour plus d'informations sur le projet, voir les sections "Projet" ou "Vidéos"
 
 
-![teensy4_1](https://user-images.githubusercontent.com/63372980/112299077-bdf78e00-8c97-11eb-9e5a-48d38a81c70e.jpg)
-
-## Moteurs pas à pas
-Les moteurs utilisés sont des NEMA 17 (42x42mm), caractérisés par un courant nominal de 2.1A et un couple maximal de 65N.cm.
 
 
-![Moteurs_pas_a_pas](https://user-images.githubusercontent.com/63372980/112299300-f5663a80-8c97-11eb-955c-90d9c4aca975.JPG)
 
-## Contrôleurs de moteurs pas à pas
-Les contrôleurs utilisés pour commander les moteurs pas à pas sont des DM556, supportant une alimentation en 48V pour maximiser le couple à haute vitesse des moteurs pas à pas.
-
-## Structure en profilés
-Le squelette du projet a été réalisé en profilés aluminium modulaires, fournis par la société française SystéAl.
-
-![Structure_profile](https://user-images.githubusercontent.com/63372980/112300408-1b400f00-8c99-11eb-96ef-c61bf844f2d0.JPG)
-
-## CAO
-Toute la structure, et une partie des pièces ont été ou sont en train d'être modélisées sous PTC Créo, afin de mieux prévoir l'encombrement de l'espace et permettre l'impression 3D d'une partie des pièces (les autres étant achetées ou obtenues à partir d'aluminium brut).
-
-![rendu_asm_angle](https://user-images.githubusercontent.com/63372980/112300258-ee8bf780-8c98-11eb-9c75-3e42fb3abec0.jpg)
-
-![creo_rendu_Ping](https://user-images.githubusercontent.com/63372980/112300320-019ec780-8c99-11eb-857f-2b8d3e093b11.png)
