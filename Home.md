@@ -21,9 +21,13 @@ Depuis octobre 2020, j'ai entrepris de recréer seul ce projet, de manière plus
 
 # 
 
-Pour plus d'informations sur le projet, voir les sections "Projet" ou "Vidéos"
+
+**[ Pour plus d'informations sur le projet, voir les sections "[Projet](https://github.com/MaximeGregot/PING_Project/wiki/Projet)" ou "[Vidéos](https://github.com/MaximeGregot/PING_Project/wiki/Vid%C3%A9os)" ]**
 
 
+
+
+# 
 
 
 
