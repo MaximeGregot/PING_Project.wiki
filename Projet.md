@@ -2,6 +2,7 @@
 ## Microcontrôleur utilisé
 Après avoir utilisé un microcontrôleur Arduino (Pro Mini), j'ai décidé de m'orienter vers un microcontrôleur Teensy 4.1, pour son grand nombre d'entrées/sorties disposant toutes d'une capacité d'interrupt, sa cadence de processeur beaucoup plus élevée et sa gestion en parallèle des LEDs.
 
+![teensy4_1](https://user-images.githubusercontent.com/63372980/112299077-bdf78e00-8c97-11eb-9e5a-48d38a81c70e.jpg)
 
 ## Moteurs pas à pas
 Les moteurs utilisés sont des NEMA 17 (42x42mm), caractérisés par un courant nominal de 2.1A et un couple maximal de 65N.cm.
