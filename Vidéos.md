@@ -1,4 +1,4 @@
-# Voici quelques vidéos de l'avancée du projet, en commençant par le plus récent
+## Voici quelques vidéos de l'avancée du projet, en commençant par le plus récent
 
 
 ### Déplacement d'un chariot à haute vitesse
