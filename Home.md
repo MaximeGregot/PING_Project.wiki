@@ -14,7 +14,7 @@ Il consistait en un châssis issu d'une imprimante 3D non fonctionnelle, que j'a
 
 ![Apercu_final](https://user-images.githubusercontent.com/63372980/112311414-f8682780-8ca5-11eb-97df-240f8fa27a70.JPG)
 
-## Projet Ping V2
+## Projet Ping Version 2
 Depuis octobre 2020, j'ai entrepris de recréer seul ce projet, de manière plus ambitieuse. L'objectif est de réaliser un jeu _Pong_ dont tous les éléments soient mécaniques (sans affichage LED, contrairement au précédent projet). De plus, il pourra être jouable jusqu'à 4 joueurs, et l'ensemble du mécanisme sera caché de la vue des utilisateurs, la transmission du mouvement des éléments se réalisant par un jeu d'aimants.
 
 ![Chariot_haute_vitesse_GIF](https://user-images.githubusercontent.com/63372980/112321058-e25f6480-8caf-11eb-8ef4-e74ea85f8160.gif)
